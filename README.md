@@ -1,2 +1,3 @@
-# python-tp
-Projet HTML/CSS créé sur QuickLab2.0 (M104)
+# PYTHON TP
+
+Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
